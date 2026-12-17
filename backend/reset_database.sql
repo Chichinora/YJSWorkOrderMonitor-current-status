@@ -1,0 +1,25 @@
+-- 僅供開發／示範資料庫重建使用。執行前請先完成備份。
+SET FOREIGN_KEY_CHECKS = 0;
+DROP TABLE IF EXISTS quality_abnormal_record;
+DROP TABLE IF EXISTS monitoring_record;
+DROP TABLE IF EXISTS equipment_status_log;
+DROP TABLE IF EXISTS material_status_log;
+DROP TABLE IF EXISTS person_work_log;
+DROP TABLE IF EXISTS person_attendance;
+DROP TABLE IF EXISTS environment;
+DROP TABLE IF EXISTS operation_parameter;
+DROP TABLE IF EXISTS work_order_operation;
+DROP TABLE IF EXISTS work_order_material;
+DROP TABLE IF EXISTS work_order;
+DROP TABLE IF EXISTS bom_detail;
+DROP TABLE IF EXISTS bom;
+DROP TABLE IF EXISTS material;
+DROP TABLE IF EXISTS product;
+DROP TABLE IF EXISTS user_account;
+DROP TABLE IF EXISTS employee;
+DROP TABLE IF EXISTS equipment;
+DROP TABLE IF EXISTS work_station;
+DROP TABLE IF EXISTS unit;
+DROP TABLE IF EXISTS department;
+DROP TABLE IF EXISTS factory;
+SET FOREIGN_KEY_CHECKS = 1;
